@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.4 2390de5a">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-12-12T13:54:13Z"/>
+
+  <node id="11837762894" lat="11.8662592" lon="109.0849566">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV001km55"/>
+  </node>
+  <node id="11837762895" lat="11.8575338" lon="109.0871051">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV002km56"/>
+  </node>
+  <node id="11837762896" lat="11.8397751" lon="109.0860621">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV003km58"/>
+  </node>
+  <node id="11837762897" lat="11.8231765" lon="109.0789683">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV004km60"/>
+  </node>
+  <node id="11837762898" lat="11.8054450" lon="109.0722216">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV005km62"/>
+  </node>
+  <node id="11837762899" lat="11.7887068" lon="109.0691517">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV006km64"/>
+  </node>
+  <node id="11837762900" lat="11.7886812" lon="109.0692746">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV006km64"/>
+  </node>
+  <node id="11837762901" lat="11.8054151" lon="109.0723866">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV005km62"/>
+  </node>
+  <node id="11837762902" lat="11.8230994" lon="109.0791108">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV004km60"/>
+  </node>
+  <node id="11837762903" lat="11.8397267" lon="109.0862138">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV003km58"/>
+  </node>
+  <node id="11837762904" lat="11.8575541" lon="109.0872431">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV002km56"/>
+  </node>
+  <node id="11837762905" lat="11.8662671" lon="109.0851104">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV001km55"/>
+  </node>
+  <node id="11837762906" lat="11.7714556" lon="109.0642404">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV007km66"/>
+  </node>
+  <node id="11837762907" lat="11.7713891" lon="109.0643577">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV007km66"/>
+  </node>
+  <node id="11837762908" lat="11.7635269" lon="109.0599646">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV008km67"/>
+  </node>
+  <node id="11837762909" lat="11.7634631" lon="109.0601028">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV008km67"/>
+  </node>
+  <node id="11837762910" lat="11.7588249" lon="109.0572652">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV009km67+6"/>
+  </node>
+  <node id="11837762911" lat="11.7587534" lon="109.0574056">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV009km67+6"/>
+  </node>
+  <node id="11837762912" lat="11.7322253" lon="109.0418582">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV010km71"/>
+  </node>
+  <node id="11837762913" lat="11.7322135" lon="109.0418511">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV011km71"/>
+  </node>
+  <node id="11837762914" lat="11.7321567" lon="109.0419786">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV010km71"/>
+  </node>
+  <node id="11837762915" lat="11.7321443" lon="109.0419704">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV011km71"/>
+  </node>
+  <node id="11837762916" lat="11.7166793" lon="109.0326189">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV012km73"/>
+  </node>
+  <node id="11837762917" lat="11.7166116" lon="109.0327472">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV012km73"/>
+  </node>
+  <node id="11837762918" lat="11.7044806" lon="109.0197064">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV013km75"/>
+  </node>
+  <node id="11837762919" lat="11.7043618" lon="109.0197629">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV013km75"/>
+  </node>
+  <node id="11837762920" lat="11.7015405" lon="109.0053764">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV014km76+7"/>
+  </node>
+  <node id="11837762921" lat="11.7014217" lon="109.0053876">
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="90"/>
+    <tag k="ref" v="CCTV014km76+7"/>
+  </node>
+  <node id="13354673787" lat="12.6597929" lon="108.0304502">
+    <tag k="direction" v="235"/>
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="50"/>
+  </node>
+  <node id="13354687534" lat="12.7119694" lon="108.0696943">
+    <tag k="direction" v="45"/>
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="50"/>
+  </node>
+
+</osm>

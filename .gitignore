@@ -1,0 +1,8 @@
+.backup*
+.gradle
+.idea
+*.iml
+.kotlin
+.DS_Store
+app/build/*
+tools/.venv/
